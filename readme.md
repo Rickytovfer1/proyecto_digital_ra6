@@ -42,44 +42,48 @@ Información obtenida:
   - Contraseñas seguras y autenticación
   - Copias de seguridad automáticas
 
+## 7) RRHH
+- Nuevas competencias digitales:
+  - Uso de software médico
+  - Gestión de plataformas online
 
-## 👨‍💻 7. Recursos humanos
-
-- Nuevos perfiles necesarios:
-- Formación requerida:
 - Cambios organizativos:
+  - Formación digital para empleados
+  - Mayor uso de herramientas tecnológicas
 
----
+## 8) Integración
+- Sistemas conectados:
+  - Base de datos
+  - Plataforma web
+  - Sistema de pagos
 
-## 🔗 8. Integración de sistemas
+- Procesos automatizados:
+  - Reserva de citas
+  - Envío de recordatorios automáticos
 
-- ERP utilizado o propuesto:
-- CRM utilizado o propuesto:
-- BPM / automatización:
-- Integración entre sistemas:
+## 9) Valor
+- Beneficios de digitalizar:
+  - Mayor rapidez
+  - Mejor atención al cliente
+  - Menos errores administrativos
 
----
+- Riesgos de no hacerlo:
+  - Pérdida de clientes
+  - Procesos lentos
+  - Menor competitividad
 
-## 💡 9. Valor del proyecto
+## 10) UML
+- Casos de uso:
+  - Registrar paciente
+  - Reservar cita
+  - Consultar historial médico
+  - Realizar pago
 
-- Beneficios económicos:
-- Mejora operativa:
-- Ventaja competitiva:
-- Riesgos de no digitalizar:
+- Clases:
+  - Paciente
+  - Médico
+  - Cita
+  - Factura
 
----
-
-## 📐 10. Modelado UML (OBLIGATORIO)
-
-### Casos de uso
-- Actores:
-- Funcionalidades principales:
-
-### Diagrama de clases
-- Entidades principales:
-- Relaciones:
-
-### Diagrama de secuencia (opcional)
-- Caso representado:
-
----
+## 11) Conclusión
+- La transformación digital permite a la clínica mejorar sus servicios, optimizar procesos y ofrecer una atención más rápida y eficiente.
