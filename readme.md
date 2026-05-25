@@ -1,40 +1,20 @@
-# 🚀 Proyecto de Transformación Digital (RA6)
+# Proyecto RA6 · Transformación Digital
 
-## 🧑‍💼 1. Empresa
-- Nombre de la empresa:
-- Sector:
-- Descripción breve:
+## 1) Empresa
+- Nombre: SmartClinic
+- Sector: Clínica médica privada
+- Situación actual:
+La clínica trabaja con citas por teléfono y documentos en papel. La gestión de pacientes es lenta y muchos procesos son manuales.
 
----
+## 2) Objetivos
+- Digitalizar las citas médicas.
+- Automatizar la gestión de historiales.
+- Mejorar la comunicación con pacientes.
 
-## 🎯 2. Objetivos estratégicos (SMART)
-
-### Objetivo 1
-- Descripción:
-- Métrica:
-- Plazo:
-
-### Objetivo 2
-- Descripción:
-- Métrica:
-- Plazo:
-
-### Objetivo 3
-- Descripción:
-- Métrica:
-- Plazo:
-
----
-
-## 🏢 3. Áreas de la empresa
-
-| Área | Función | Sub-objetivo digital | Impacto esperado |
-|------|--------|----------------------|------------------|
-|      |        |                      |                  |
-|      |        |                      |                  |
-|      |        |                      |                  |
-
----
+## 3) Áreas
+- Administración
+- Atención al paciente
+- Sistemas informáticos
 
 ## ⚙️ 4. Tecnologías habilitadoras digitales (THD)
 
