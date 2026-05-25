@@ -15,46 +15,33 @@ La clínica trabaja con citas por teléfono y documentos en papel. La gestión d
 - Administración
 - Atención al paciente
 - Sistemas informáticos
+Relación entre ellas:
+Administración organiza citas, atención al paciente gestiona consultas y sistemas mantiene las plataformas digitales.
 
-## ⚙️ 4. Tecnologías habilitadoras digitales (THD)
+## 4) Tecnologías
+- Cloud computing
+- Base de datos SQL
+- Aplicación web para citas online
 
-- Tecnología 1:
-  - Uso en la empresa:
-- Tecnología 2:
-  - Uso en la empresa:
-- Tecnología 3:
-  - Uso en la empresa:
-- Tecnología 4:
-  - Uso en la empresa:
-- Tecnología 5:
-  - Uso en la empresa:
+## 5) Datos
+- Datos de pacientes
+- Historiales médicos
+- Facturación y citas
 
----
+Información obtenida:
+- Número de pacientes
+- Horarios más utilizados
+- Control de pagos y consultas
 
-## 📊 5. Datos y tratamiento de la información
+## 6) Seguridad
+- Riesgos:
+  - Robo de datos médicos
+  - Acceso no autorizado
 
-- Tipos de datos que genera la empresa:
-- Cómo se capturan:
-- Cómo se almacenan:
-- Cómo se procesan:
-- Cómo se analizan:
-- Uso en la toma de decisiones:
+- Medidas de protección:
+  - Contraseñas seguras y autenticación
+  - Copias de seguridad automáticas
 
----
-
-## 🔐 6. Seguridad y riesgos
-
-### Riesgos identificados
-1.
-2.
-3.
-
-### Medidas de protección
-1.
-2.
-3.
-
----
 
 ## 👨‍💻 7. Recursos humanos
 
